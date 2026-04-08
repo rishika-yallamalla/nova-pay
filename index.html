@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaPay Bank</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CUSTOM CURSOR -->
+
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="nav-logo" onclick="showPage('home')" style="cursor:pointer;">NovaPay</div>
+  <ul class="nav-links">
+    <li><a href="#" onclick="showPage('home')">Home</a></li>
+    <li><a href="#" onclick="showPage('services')">Services</a></li>
+    <li><a href="#" onclick="showPage('loan')">Loans</a></li>
+    <li><a href="#" onclick="showPage('feedback')">Feedback</a></li>
+  </ul>
+  <div class="nav-cta">
+    <button class="btn-ghost" onclick="showPage('login')">Sign In</button>
+    <button class="btn-gold" onclick="showPage('register')">Get Started</button>
+  </div>
+  <!-- Mobile hamburger -->
+  <button class="nav-hamburger" id="navHamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile nav drawer -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#" onclick="showPage('home');closeMobileNav()">Home</a>
+  <a href="#" onclick="showPage('services');closeMobileNav()">Services</a>
+  <a href="#" onclick="showPage('loan');closeMobileNav()">Loans</a>
+  <a href="#" onclick="showPage('login');closeMobileNav()">Sign In</a>
+  <a href="#" onclick="showPage('register');closeMobileNav()" class="mobile-nav-cta">Get Started</a>
+</div>
+
+<!-- =========================================================
+     HOME PAGE
+     ========================================================= -->
+<div id="page-home" class="page active">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="grid-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-tag"><span></span> Next-Gen Digital Banking</div>
+      <h1>Banking that moves at <em>your speed</em></h1>
+      <p class="hero-sub">NovaPay gives you complete control of your finances — instant transfers, smart analytics, and premium cards, all in one beautifully designed platform.</p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="showPage('register')">Open Free Account</button>
+        <button class="btn-outline" onclick="showPage('services')">
+          <span>&#9654;</span> Explore Services
+        </button>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="card-3d">
+        <div class="card-logo">NovaPay</div>
+        <div class="card-chip"></div>
+        <div class="card-number">4219 •••• •••• 8842</div>
+        <div class="card-meta">
+          <div><span>Card Holder</span><strong>Alex Morgan</strong></div>
+          <div><span>Expires</span><strong>09 / 28</strong></div>
+        </div>
+        <div class="card-circles"><div></div><div></div></div>
+      </div>
+      <div class="float-stat float-stat-1">
+        <div class="float-stat-icon">💸</div>
+        <div>
+          <div class="float-stat-label">Monthly Savings</div>
+          <div class="float-stat-val">+₹1,284</div>
+        </div>
+      </div>
+      <div class="float-stat float-stat-2">
+        <div class="float-stat-icon">✅</div>
+        <div>
+          <div class="float-stat-label">Transaction</div>
+          <div class="float-stat-val">Approved</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar">
+    <div class="stat"><div class="stat-num"><em>4.8M</em>+</div><div class="stat-label">Active Users</div></div>
+    <div class="stat"><div class="stat-num">₹<em>12B</em></div><div class="stat-label">Processed Monthly</div></div>
+    <div class="stat"><div class="stat-num"><em>140</em>+</div><div class="stat-label">Countries Supported</div></div>
+    <div class="stat"><div class="stat-num"><em>99.9</em>%</div><div class="stat-label">Uptime Guarantee</div></div>
+    <div class="stat"><div class="stat-num"><em>4.9</em>★</div><div class="stat-label">App Store Rating</div></div>
+  </div>
+
+  <!-- FEATURES -->
+  <section class="section" id="features-section">
+    <div class="section-label">Why NovaPay</div>
+    <div class="section-title">Everything you need to <em>manage money</em> smarter</div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feat-icon blue">⚡</div>
+        <h3>Instant Transfers</h3>
+        <p>Send and receive money globally in seconds. No delays, no hidden fees — just instant, reliable transfers across 140+ countries.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feat-icon green">🔒</div>
+        <h3>Bank-Grade Security</h3>
+        <p>Military-grade encryption with biometric authentication, real-time fraud detection, and 256-bit SSL protection on every transaction.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feat-icon gold">📊</div>
+        <h3>Smart Analytics</h3>
+        <p>AI-powered spending insights that help you save more. Visualize patterns, track goals, and get personalized financial advice.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feat-icon blue">💳</div>
+        <h3>Premium Metal Cards</h3>
+        <p>Exclusive NovaPay metal card with unlimited cashback, airport lounge access, and zero foreign transaction fees worldwide.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feat-icon green">🌍</div>
+        <h3>Multi-Currency Wallet</h3>
+        <p>Hold, convert, and spend in 50+ currencies at real exchange rates. Travel without boundaries and trade with confidence.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feat-icon gold">🤖</div>
+        <h3>AI Finance Assistant</h3>
+        <p>Your personal AI banker available 24/7. Get investment advice, spending forecasts, and bill reminders all in one chat.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonial-section">
+    <div class="section-label">Loved by Millions</div>
+    <div class="section-title">What our <em>customers</em> say</div>
+    <div class="testimonials">
+      <div class="tcard">
+        <div class="tcard-stars">★★★★★</div>
+        <p>"NovaPay completely transformed the way I manage my money. The analytics dashboard alone is worth switching for — I've saved over ₹3K this year."</p>
+        <div class="tcard-author">
+          <div class="tcard-avatar" style="background:linear-gradient(135deg,#3d6bff,#00d4aa);">JK</div>
+          <div><div class="tcard-name">Jordan Kim</div><div class="tcard-role">Freelance Designer, NYC</div></div>
+        </div>
+      </div>
+      <div class="tcard">
+        <div class="tcard-stars">★★★★★</div>
+        <p>"The instant international transfers are a game changer for my business. Clients in Europe pay me instantly, and I never worry about exchange rates."</p>
+        <div class="tcard-author">
+          <div class="tcard-avatar" style="background:linear-gradient(135deg,#c8a96e,#e4c98a);">SP</div>
+          <div><div class="tcard-name">Sara Patel</div><div class="tcard-role">E-commerce Founder, London</div></div>
+        </div>
+      </div>
+      <div class="tcard">
+        <div class="tcard-stars">★★★★★</div>
+        <p>"I tried 4 different banking apps before NovaPay. The design is gorgeous, the security is tight, and customer support actually responds. 10/10."</p>
+        <div class="tcard-author">
+          <div class="tcard-avatar" style="background:linear-gradient(135deg,#a064ff,#3d6bff);">MR</div>
+          <div><div class="tcard-name">Marcus Rivera</div><div class="tcard-role">Software Engineer, Berlin</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-section">
+    <div class="cta-bg"></div>
+    <div class="cta-content">
+      <div class="section-label">Get Started Today</div>
+      <h2 class="section-title">Ready to take control of your <em>financial future?</em></h2>
+      <p>Join 4.8 million users who trust NovaPay with their money. Open your account in under 3 minutes — no paperwork, no waiting.</p>
+      <div class="cta-actions">
+        <button class="btn-primary" onclick="showPage('register')">Create Free Account</button>
+        <button class="btn-outline" onclick="showPage('loan')">Apply for a Loan</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo">NovaPay</div>
+        <p>The future of digital banking — fast, secure, and beautifully designed for the modern world.</p>
+        <div class="footer-social">
+          <a href="#">𝕏</a><a href="#">in</a><a href="#">f</a><a href="#">▶</a>
+        </div>
+      </div>
+      <div class="footer-links-group">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#" onclick="showPage('services')">Services</a>
+          <a href="#" onclick="showPage('loan')">Loans</a>
+          <a href="#">Security</a>
+          <a href="#" onclick="showPage('services')">Pricing</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About</a><a href="#">Blog</a><a href="#">Careers</a><a href="#">Press</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a><a href="#">Licenses</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 NovaPay Inc. All rights reserved.</span>
+      <span>RBI Regulated · Licensed across India</span>
+    </div>
+  </footer>
+</div><!-- /home -->
+
+<!-- =========================================================
+     LOGIN PAGE
+     ========================================================= -->
+<div id="page-login" class="page">
+  <div class="auth-wrap">
+    <div class="auth-left">
+      <div class="auth-left-content">
+        <div class="nav-logo" style="margin-bottom:40px;font-size:1.8rem;">NovaPay</div>
+        <h2>Welcome back to the future of <em>banking</em></h2>
+        <p>Access your account, track your spending, and manage your money — all from one sleek dashboard.</p>
+        <ul class="auth-feature-list">
+          <li>Instant access to all your accounts</li>
+          <li>Real-time transaction notifications</li>
+          <li>AI-powered spending insights</li>
+          <li>Multi-currency portfolio view</li>
+          <li>24/7 fraud monitoring &amp; alerts</li>
+        </ul>
+        <div class="auth-trust-badges">
+          <div class="trust-badge">🔒 256-bit SSL</div>
+          <div class="trust-badge">🏦 RBI Insured</div>
+          <div class="trust-badge">⭐ 4.9 Rated</div>
+        </div>
+      </div>
+    </div>
+    <div class="auth-right">
+      <div class="auth-form-wrap">
+        <div class="auth-form-header">
+          <h3>Sign In</h3>
+          <p class="sub">Don't have an account? <a href="#" onclick="showPage('register')">Create one free →</a></p>
+        </div>
+
+        <div class="form-group">
+          <label>Email Address</label>
+          <div class="input-icon-wrap">
+            <span class="input-icon">✉</span>
+            <input type="email" placeholder="you@example.com">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <div class="input-icon-wrap">
+            <span class="input-icon">🔑</span>
+            <input type="password" id="loginPassword" placeholder="••••••••••">
+            <button class="toggle-pw" onclick="togglePassword('loginPassword',this)" type="button">👁</button>
+          </div>
+        </div>
+
+        <div class="form-extras">
+          <label class="checkbox-label">
+            <input type="checkbox"> <span>Remember me</span>
+          </label>
+          <a href="#" class="forgot-link">Forgot password?</a>
+        </div>
+
+        <button class="form-btn" onclick="handleLogin()">Sign In to NovaPay</button>
+
+        <div class="form-divider">or continue with</div>
+        <div class="social-btns">
+          <button class="social-btn">🔵 Google</button>
+          <button class="social-btn">🍎 Apple</button>
+        </div>
+
+        <div class="form-link">New here? <a href="#" onclick="showPage('register')">Create a free account</a></div>
+        <div style="margin-top:24px;text-align:center;">
+          <a href="#" onclick="showPage('home')" class="back-link">← Back to Home</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- /login -->
+
+<!-- =========================================================
+     REGISTER PAGE
+     ========================================================= -->
+<div id="page-register" class="page">
+  <div class="auth-wrap">
+    <div class="auth-left">
+      <div class="auth-left-content">
+        <div class="nav-logo" style="margin-bottom:40px;font-size:1.8rem;">NovaPay</div>
+        <h2>Join <em>4.8 million</em> people banking smarter</h2>
+        <p>Open your account in under 3 minutes. No credit check, no paperwork, no waiting. Just smart banking from day one.</p>
+        <ul class="auth-feature-list">
+          <li>Free account, no monthly fees</li>
+          <li>Get your virtual card instantly</li>
+          <li>Up to 5% cashback on purchases</li>
+          <li>Premium metal card in 3–5 days</li>
+          <li>RBI insured up to ₹5,00,000</li>
+        </ul>
+        <div class="auth-trust-badges">
+          <div class="trust-badge">🔒 256-bit SSL</div>
+          <div class="trust-badge">🏦 RBI Insured</div>
+          <div class="trust-badge">🚀 3-Min Setup</div>
+        </div>
+      </div>
+    </div>
+    <div class="auth-right">
+      <div class="auth-form-wrap">
+        <div class="auth-form-header">
+          <h3>Create Account</h3>
+          <p class="sub">Already have one? <a href="#" onclick="showPage('login')">Sign in →</a></p>
+        </div>
+
+        <!-- Step indicator -->
+        <div class="step-indicator">
+          <div class="step active" id="step-dot-1"><span>1</span><label>Personal</label></div>
+          <div class="step-line"></div>
+          <div class="step" id="step-dot-2"><span>2</span><label>Security</label></div>
+          <div class="step-line"></div>
+          <div class="step" id="step-dot-3"><span>3</span><label>Account</label></div>
+        </div>
+
+        <!-- Step 1 -->
+        <div class="reg-step" id="reg-step-1">
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" id="reg-fname" placeholder="Alex">
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" id="reg-lname" placeholder="Morgan">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="reg-email" placeholder="you@example.com">
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" id="reg-phone" placeholder="+91 98765 43210">
+          </div>
+          <button class="form-btn" onclick="nextRegStep(2)">Continue →</button>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="reg-step hidden" id="reg-step-2">
+          <div class="form-group">
+            <label>Password</label>
+            <div class="input-icon-wrap">
+              <input type="password" id="reg-password" placeholder="Min. 8 characters" oninput="checkPasswordStrength(this.value)">
+              <button class="toggle-pw" onclick="togglePassword('reg-password',this)" type="button">👁</button>
+            </div>
+            <div class="pw-strength" id="pw-strength">
+              <div class="pw-bar"><div class="pw-fill" id="pw-fill"></div></div>
+              <span id="pw-label">Enter a password</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Confirm Password</label>
+            <div class="input-icon-wrap">
+              <input type="password" id="reg-confirm" placeholder="Repeat your password">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Date of Birth</label>
+            <input type="date" id="reg-dob">
+          </div>
+          <div style="display:flex;gap:12px;">
+            <button class="btn-outline" onclick="nextRegStep(1)" style="flex:1;justify-content:center;">← Back</button>
+            <button class="form-btn" onclick="nextRegStep(3)" style="flex:2;">Continue →</button>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="reg-step hidden" id="reg-step-3">
+          <div class="form-group">
+            <label>Account Type</label>
+            <select id="reg-account-type">
+              <option>Personal Account</option>
+              <option>Business Account</option>
+              <option>Student Account</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Country of Residence</label>
+            <select id="reg-country">
+              <option>United States</option>
+              <option>United Kingdom</option>
+              <option>Canada</option>
+              <option>Australia</option>
+              <option>Germany</option>
+              <option>India</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="checkbox-label" style="align-items:flex-start;gap:10px;">
+              <input type="checkbox" id="reg-terms" style="margin-top:2px;">
+              <span style="font-size:0.82rem;color:var(--muted);line-height:1.5;">
+                I agree to NovaPay's <a href="#" style="color:var(--gold);">Terms of Service</a> and <a href="#" style="color:var(--gold);">Privacy Policy</a>
+              </span>
+            </label>
+          </div>
+          <div style="display:flex;gap:12px;">
+            <button class="btn-outline" onclick="nextRegStep(2)" style="flex:1;justify-content:center;">← Back</button>
+            <button class="form-btn" onclick="handleRegister()" style="flex:2;">Create Account 🎉</button>
+          </div>
+        </div>
+
+        <div style="margin-top:20px;text-align:center;">
+          <a href="#" onclick="showPage('home')" class="back-link">← Back to Home</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- /register -->
+
+<!-- =========================================================
+     SERVICES PAGE
+     ========================================================= -->
+<div id="page-services" class="page">
+
+  <div class="page-hero">
+    <div class="section-label">Our Services</div>
+    <h1>Everything you need, <em>nothing you don't</em></h1>
+    <p>From everyday spending to global investment — NovaPay offers a complete suite of financial tools built for modern life.</p>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon s1">💳</div>
+      <div class="service-body">
+        <h3>Smart Debit &amp; Credit Cards</h3>
+        <p>Premium metal cards with real-time spending controls, instant freeze/unfreeze, virtual card generation, and intelligent limits. Accepted in 180+ countries.</p>
+        <span class="service-tag">Most Popular</span>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon s2">🌍</div>
+      <div class="service-body">
+        <h3>Global Money Transfers</h3>
+        <p>Send money to 140+ countries in seconds with zero fees on standard transfers. Real mid-market exchange rates with no markup — ever.</p>
+        <span class="service-tag">Zero Fees</span>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon s3">📈</div>
+      <div class="service-body">
+        <h3>Investments &amp; Savings</h3>
+        <p>Automated savings pots, high-yield accounts up to 4.5% APY, and fractional stock &amp; ETF investing all inside your NovaPay app.</p>
+        <span class="service-tag">4.5% APY</span>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon s4">🏦</div>
+      <div class="service-body">
+        <h3>Business Banking</h3>
+        <p>Multi-user accounts, team spending cards, bulk payroll, invoicing, and accounting integrations with QuickBooks, Xero, and Stripe.</p>
+        <span class="service-tag">For Teams</span>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon s5">🔐</div>
+      <div class="service-body">
+        <h3>Crypto &amp; DeFi Wallet</h3>
+        <p>Buy, sell, and store 200+ cryptocurrencies directly in your NovaPay wallet. Seamlessly bridge between traditional and decentralized finance.</p>
+        <span class="service-tag">200+ Coins</span>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon s6">🤖</div>
+      <div class="service-body">
+        <h3>AI Financial Advisor</h3>
+        <p>A 24/7 AI assistant that analyzes your financial health, suggests savings strategies, flags unusual charges, and helps you hit your goals faster.</p>
+        <span class="service-tag">AI-Powered</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRICING REMOVED -->
+  <div class="pricing-section" style="display:none;">
+    <div class="section-label">Simple Pricing</div>
+    <div class="section-title">Choose your <em>plan</em></div>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <div class="pricing-name">Starter</div>
+        <div class="pricing-price">₹0 <span>/ month</span></div>
+        <div class="pricing-desc">Perfect for getting started with digital banking.</div>
+        <ul class="pricing-features">
+          <li>Virtual debit card</li>
+          <li>3 free transfers/month</li>
+          <li>Basic analytics</li>
+          <li>Mobile app access</li>
+          <li>RBI insured</li>
+        </ul>
+        <button class="btn-outline" style="width:100%;justify-content:center;" onclick="showPage('register')">Get Started Free</button>
+      </div>
+      <div class="pricing-card featured">
+        <div class="popular-badge">Most Popular</div>
+        <div class="pricing-name">Premium</div>
+        <div class="pricing-price">₹749 <span>/ month</span></div>
+        <div class="pricing-desc">For people who want the full NovaPay experience.</div>
+        <ul class="pricing-features">
+          <li>Metal card (free shipping)</li>
+          <li>Unlimited transfers</li>
+          <li>AI analytics &amp; advisor</li>
+          <li>5% cashback on spending</li>
+          <li>Multi-currency wallet</li>
+          <li>Priority support 24/7</li>
+        </ul>
+        <button class="btn-primary" style="width:100%;text-align:center;" onclick="showPage('register')">Start Free Trial</button>
+      </div>
+      <div class="pricing-card">
+        <div class="pricing-name">Business</div>
+        <div class="pricing-price">₹2,399 <span>/ month</span></div>
+        <div class="pricing-desc">Complete financial infrastructure for your team.</div>
+        <ul class="pricing-features">
+          <li>Up to 20 team cards</li>
+          <li>Bulk payroll &amp; invoicing</li>
+          <li>Accounting integrations</li>
+          <li>Advanced spend controls</li>
+          <li>Dedicated account manager</li>
+          <li>SLA 99.99% uptime</li>
+        </ul>
+        <button class="btn-outline" style="width:100%;justify-content:center;" onclick="showPage('register')">Get Started</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo">NovaPay</div>
+        <p>The future of digital banking — fast, secure, and beautifully designed for the modern world.</p>
+        <div class="footer-social">
+          <a href="#">𝕏</a><a href="#">in</a><a href="#">f</a><a href="#">▶</a>
+        </div>
+      </div>
+      <div class="footer-links-group">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#">Features</a><a href="#">Security</a><a href="#">Pricing</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About</a><a href="#">Blog</a><a href="#">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 NovaPay Inc. All rights reserved.</span>
+      <span>RBI Regulated · Licensed across India</span>
+    </div>
+  </footer>
+</div><!-- /services -->
+
+<!-- =========================================================
+     LOAN PAGE
+     ========================================================= -->
+<div id="page-loan" class="page">
+
+  <!-- HERO -->
+  <div class="page-hero loan-hero">
+    <div class="loan-hero-bg"></div>
+    <div class="section-label">NovaPay Loans</div>
+    <h1>Smart loans at <em>smarter rates</em></h1>
+    <p>Get the funds you need — personal loans, home loans, auto financing — with instant decisions and no hidden fees.</p>
+    <div class="hero-actions" style="justify-content:center;margin-top:32px;">
+      <button class="btn-primary" onclick="document.getElementById('loan-apply').scrollIntoView({behavior:'smooth'})">Apply Now — It's Free</button>
+      <button class="btn-outline" onclick="document.getElementById('loan-calc').scrollIntoView({behavior:'smooth'})">
+        <span>🧮</span> Loan Calculator
+      </button>
+    </div>
+  </div>
+
+  <!-- LOAN TYPES -->
+  <section class="section">
+    <div class="section-label">Loan Products</div>
+    <div class="section-title">Pick the loan that fits <em>your life</em></div>
+    <div class="loan-types-grid">
+      <div class="loan-type-card" onclick="selectLoanType(this,'Personal Loan')">
+        <div class="loan-type-icon">🧑‍💼</div>
+        <h3>Personal Loan</h3>
+        <p>Cover any expense — medical, travel, home improvement, or debt consolidation.</p>
+        <div class="loan-rate-badge">From 5.9% APR</div>
+        <div class="loan-type-detail">Up to 10,00,000 · 12–60 months</div>
+      </div>
+      <div class="loan-type-card" onclick="selectLoanType(this,'Home Loan')">
+        <div class="loan-type-icon">🏠</div>
+        <h3>Home Loan</h3>
+        <p>Finance your dream home with competitive fixed and variable mortgage rates.</p>
+        <div class="loan-rate-badge">From 3.5% APR</div>
+        <div class="loan-type-detail">Up to 20,00,000 · 10–30 years</div>
+      </div>
+      <div class="loan-type-card" onclick="selectLoanType(this,'Auto Loan')">
+        <div class="loan-type-icon">🚗</div>
+        <h3>Auto Loan</h3>
+        <p>New or used vehicle financing with fast approval and flexible repayment.</p>
+        <div class="loan-rate-badge">From 4.2% APR</div>
+        <div class="loan-type-detail">Up to 1,00,000 · 24–84 months</div>
+      </div>
+      <div class="loan-type-card" onclick="selectLoanType(this,'Business Loan')">
+        <div class="loan-type-icon">💼</div>
+        <h3>Business Loan</h3>
+        <p>Fuel your business growth — equipment, inventory, expansion, or working capital.</p>
+        <div class="loan-rate-badge">From 6.5% APR</div>
+        <div class="loan-type-detail">Up to 5,00,000 · 6–60 months</div>
+      </div>
+      <div class="loan-type-card" onclick="selectLoanType(this,'Education Loan')">
+        <div class="loan-type-icon">🎓</div>
+        <h3>Education Loan</h3>
+        <p>Invest in your future with low-interest student loans and flexible deferment options.</p>
+        <div class="loan-rate-badge">From 3.9% APR</div>
+        <div class="loan-type-detail">Up to 1,50,000 · Up to 15 years</div>
+      </div>
+      <div class="loan-type-card" onclick="selectLoanType(this,'Emergency Loan')">
+        <div class="loan-type-icon">⚡</div>
+        <h3>Emergency Loan</h3>
+        <p>Fast cash when you need it most — same-day approval and next-day disbursement.</p>
+        <div class="loan-rate-badge">From 7.9% APR</div>
+        <div class="loan-type-detail">Up to 1,00,000 · 3–24 months</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOAN CALCULATOR -->
+  <section class="section loan-calc-section" id="loan-calc">
+    <div class="loan-calc-wrap">
+      <div class="loan-calc-left">
+        <div class="section-label">Loan Calculator</div>
+        <div class="section-title">See your <em>estimated</em> payments</div>
+        <p style="color:var(--muted);margin-top:14px;line-height:1.7;font-size:0.95rem;">Drag the sliders to estimate your monthly payment. No credit check — just an instant preview.</p>
+
+        <div class="calc-group">
+          <div class="calc-label-row">
+            <label>Loan Amount</label>
+            <span class="calc-val" id="calc-amount-val">10,000</span>
+          </div>
+          <input type="range" id="calc-amount" min="1000" max="100000" step="500" value="10000" oninput="updateCalc()">
+          <div class="calc-range-hint"><span>10,000</span><span>10,00,000</span></div>
+        </div>
+
+        <div class="calc-group">
+          <div class="calc-label-row">
+            <label>Loan Term</label>
+            <span class="calc-val" id="calc-term-val">24 months</span>
+          </div>
+          <input type="range" id="calc-term" min="3" max="84" step="3" value="24" oninput="updateCalc()">
+          <div class="calc-range-hint"><span>3 months</span><span>84 months</span></div>
+        </div>
+
+        <div class="calc-group">
+          <div class="calc-label-row">
+            <label>Interest Rate (APR)</label>
+            <span class="calc-val" id="calc-rate-val">5.9%</span>
+          </div>
+          <input type="range" id="calc-rate" min="2" max="25" step="0.1" value="5.9" oninput="updateCalc()">
+          <div class="calc-range-hint"><span>2%</span><span>25%</span></div>
+        </div>
+      </div>
+
+      <div class="loan-calc-right">
+        <div class="calc-result-card">
+          <div class="calc-monthly">
+            <span class="calc-monthly-label">Monthly Payment</span>
+            <span class="calc-monthly-val" id="calc-monthly">441</span>
+          </div>
+          <div class="calc-breakdown">
+            <div class="calc-row">
+              <span>Principal</span>
+              <span id="calc-principal">1,00,000</span>
+            </div>
+            <div class="calc-row">
+              <span>Total Interest</span>
+              <span id="calc-interest">594</span>
+            </div>
+            <div class="calc-row calc-row-total">
+              <span>Total Repayment</span>
+              <span id="calc-total">10,594</span>
+            </div>
+          </div>
+          <!-- Mini donut chart -->
+          <div class="calc-donut-wrap">
+            <svg class="calc-donut" viewBox="0 0 120 120">
+              <circle class="donut-bg" cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="16"/>
+              <circle class="donut-principal" id="donut-principal" cx="60" cy="60" r="50" fill="none"
+                stroke="#c8a96e" stroke-width="16"
+                stroke-dasharray="314 314"
+                stroke-dashoffset="0"
+                stroke-linecap="round"
+                transform="rotate(-90 60 60)"/>
+              <circle class="donut-interest" id="donut-interest" cx="60" cy="60" r="50" fill="none"
+                stroke="#3d6bff" stroke-width="16"
+                stroke-dasharray="0 314"
+                stroke-dashoffset="0"
+                stroke-linecap="round"
+                transform="rotate(-90 60 60)"/>
+            </svg>
+            <div class="calc-donut-legend">
+              <div><span style="background:var(--gold)"></span>Principal</div>
+              <div><span style="background:#3d6bff"></span>Interest</div>
+            </div>
+          </div>
+          <button class="form-btn" onclick="showPage('login')" style="margin-top:24px;">Apply for This Loan →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section loan-how-section" style="background:var(--deep);">
+    <div class="section-label">Simple Process</div>
+    <div class="section-title">Get funded in <em>4 easy steps</em></div>
+    <div class="how-steps">
+      <div class="how-step">
+        <div class="how-step-num">01</div>
+        <div class="how-step-icon">📋</div>
+        <h3>Apply Online</h3>
+        <p>Fill out our 5-minute application — no paperwork, no branch visit required.</p>
+      </div>
+      <div class="how-step-arrow">→</div>
+      <div class="how-step">
+        <div class="how-step-num">02</div>
+        <div class="how-step-icon">⚡</div>
+        <h3>Instant Decision</h3>
+        <p>Our AI engine reviews your application and gives you a decision in seconds.</p>
+      </div>
+      <div class="how-step-arrow">→</div>
+      <div class="how-step">
+        <div class="how-step-num">03</div>
+        <div class="how-step-icon">✍️</div>
+        <h3>E-Sign Docs</h3>
+        <p>Review and digitally sign your loan agreement — fully secure and legally binding.</p>
+      </div>
+      <div class="how-step-arrow">→</div>
+      <div class="how-step">
+        <div class="how-step-num">04</div>
+        <div class="how-step-icon">💰</div>
+        <h3>Get Funded</h3>
+        <p>Funds deposited directly into your NovaPay account — often the same day.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOAN APPLICATION FORM -->
+  <section class="section" id="loan-apply">
+    <div class="loan-apply-wrap">
+      <div class="loan-apply-header">
+        <div class="section-label">Loan Application</div>
+        <div class="section-title">Apply in <em>minutes</em></div>
+        <p style="color:var(--muted);margin-top:14px;font-size:0.95rem;">Checking your rate won't affect your credit score.</p>
+      </div>
+
+      <div class="loan-form-card">
+        <!-- Loan form step indicator -->
+        <div class="step-indicator" style="margin-bottom:36px;">
+          <div class="step active" id="loan-dot-1"><span>1</span><label>Loan</label></div>
+          <div class="step-line"></div>
+          <div class="step" id="loan-dot-2"><span>2</span><label>Personal</label></div>
+          <div class="step-line"></div>
+          <div class="step" id="loan-dot-3"><span>3</span><label>Finance</label></div>
+          <div class="step-line"></div>
+          <div class="step" id="loan-dot-4"><span>4</span><label>Review</label></div>
+        </div>
+
+        <!-- Loan Step 1: Loan Details -->
+        <div class="loan-step" id="loan-step-1">
+          <h4 class="loan-step-title">Loan Details</h4>
+          <div class="form-group">
+            <label>Loan Type</label>
+            <select id="lf-type">
+              <option>Personal Loan</option>
+              <option>Home Loan</option>
+              <option>Auto Loan</option>
+              <option>Business Loan</option>
+              <option>Education Loan</option>
+              <option>Emergency Loan</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Loan Amount</label>
+              <input type="number" id="lf-amount" placeholder="e.g. 15000" min="500">
+            </div>
+            <div class="form-group">
+              <label>Currency</label>
+              <select id="lf-currency">
+                <option selected>INR</option><option>USD</option><option>EUR</option><option>GBP</option><option>AUD</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Loan Purpose</label>
+            <input type="text" id="lf-purpose" placeholder="e.g. Home renovation, Debt consolidation">
+          </div>
+          <div class="form-group">
+            <label>Repayment Term</label>
+            <select id="lf-term">
+              <option>6 months</option><option>12 months</option><option>24 months</option>
+              <option>36 months</option><option>48 months</option><option>60 months</option>
+            </select>
+          </div>
+          <button class="form-btn" onclick="nextLoanStep(2)">Continue →</button>
+        </div>
+
+        <!-- Loan Step 2: Personal Info -->
+        <div class="loan-step hidden" id="loan-step-2">
+          <h4 class="loan-step-title">Personal Information</h4>
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" id="lf-fname" placeholder="Alex">
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" id="lf-lname" placeholder="Morgan">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="lf-email" placeholder="you@example.com">
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" id="lf-phone" placeholder="+91 98765 43210">
+          </div>
+          <div class="form-group">
+            <label>Date of Birth</label>
+            <input type="date" id="lf-dob">
+          </div>
+          <div class="form-group">
+            <label>Address</label>
+            <input type="text" id="lf-address" placeholder="123 Main St, City, State, ZIP">
+          </div>
+          <div style="display:flex;gap:12px;">
+            <button class="btn-outline" onclick="nextLoanStep(1)" style="flex:1;justify-content:center;">← Back</button>
+            <button class="form-btn" onclick="nextLoanStep(3)" style="flex:2;">Continue →</button>
+          </div>
+        </div>
+
+        <!-- Loan Step 3: Financial Info -->
+        <div class="loan-step hidden" id="loan-step-3">
+          <h4 class="loan-step-title">Financial Information</h4>
+          <div class="form-group">
+            <label>Employment Status</label>
+            <select id="lf-employ">
+              <option>Full-time Employed</option>
+              <option>Self-Employed / Freelance</option>
+              <option>Part-time Employed</option>
+              <option>Business Owner</option>
+              <option>Student</option>
+              <option>Retired</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Annual Income</label>
+              <input type="number" id="lf-income" placeholder="e.g. 60000">
+            </div>
+            <div class="form-group">
+              <label>Monthly Expenses</label>
+              <input type="number" id="lf-expenses" placeholder="e.g. 2500">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Employer / Company Name</label>
+            <input type="text" id="lf-employer" placeholder="Acme Corp (or N/A)">
+          </div>
+          <div class="form-group">
+            <label>Credit Score Range</label>
+            <select id="lf-credit">
+              <option>Excellent (750+)</option>
+              <option>Good (700–749)</option>
+              <option>Fair (650–699)</option>
+              <option>Poor (600–649)</option>
+              <option>I don't know</option>
+            </select>
+          </div>
+          <div style="display:flex;gap:12px;">
+            <button class="btn-outline" onclick="nextLoanStep(2)" style="flex:1;justify-content:center;">← Back</button>
+            <button class="form-btn" onclick="nextLoanStep(4)" style="flex:2;">Review Application →</button>
+          </div>
+        </div>
+
+        <!-- Loan Step 4: Review -->
+        <div class="loan-step hidden" id="loan-step-4">
+          <h4 class="loan-step-title">Review &amp; Submit</h4>
+          <div class="loan-review-box" id="loan-review-box">
+            <!-- Filled by JS -->
+          </div>
+          <div class="form-group" style="margin-top:20px;">
+            <label class="checkbox-label" style="align-items:flex-start;gap:10px;">
+              <input type="checkbox" id="lf-consent">
+              <span style="font-size:0.82rem;color:var(--muted);line-height:1.5;">
+                I confirm all information is accurate and consent to a soft credit check. I agree to NovaPay's <a href="#" style="color:var(--gold);">Loan Terms</a>.
+              </span>
+            </label>
+          </div>
+          <div style="display:flex;gap:12px;">
+            <button class="btn-outline" onclick="nextLoanStep(3)" style="flex:1;justify-content:center;">← Back</button>
+            <button class="form-btn" onclick="submitLoanApplication()" style="flex:2;">Submit Application 🚀</button>
+          </div>
+        </div>
+
+        <!-- Success State -->
+        <div class="loan-step hidden" id="loan-success">
+          <div class="loan-success-wrap">
+            <div class="success-icon">🎉</div>
+            <h3>Application Submitted!</h3>
+            <p>Your loan application has been received. Our team will review it and get back to you within <strong>24 hours</strong>.</p>
+            <div class="success-ref">Reference: <strong id="loan-ref-num">NP-2025-XXXX</strong></div>
+            <div style="display:flex;gap:14px;justify-content:center;margin-top:30px;flex-wrap:wrap;">
+              <button class="btn-primary" onclick="showPage('home')">Go to Home</button>
+              <button class="btn-outline" onclick="resetLoanForm()">New Application</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOAN FAQS -->
+  <section class="section loan-faq-section" style="background:var(--deep);">
+    <div class="section-label">FAQ</div>
+    <div class="section-title">Common <em>questions</em></div>
+    <div class="faq-grid">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>Will applying affect my credit score?</span> <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-a">Checking your rate uses a soft credit inquiry, which does not affect your credit score. A hard inquiry only occurs if you accept a loan offer.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>How quickly can I get funded?</span> <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-a">Most applicants receive an instant decision. Once approved and documents are signed, funds are typically deposited within 1 business day — often same-day for NovaPay account holders.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>What's the minimum credit score required?</span> <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-a">We consider applicants across the credit spectrum. A score of 600+ improves your chances, but we look at your full financial picture, not just your score.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>Are there any prepayment penalties?</span> <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-a">No prepayment penalties — ever. Pay off your loan early and save on interest without any extra charges.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>Can I apply for multiple loan types?</span> <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-a">Yes, eligible customers can hold multiple NovaPay loan products simultaneously. Each application is evaluated independently.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>Is my data safe with NovaPay?</span> <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-a">Absolutely. All data is encrypted with 256-bit AES encryption and we never sell your personal information. We are fully ISO 27001 certified.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo">NovaPay</div>
+        <p>The future of digital banking — fast, secure, and beautifully designed for the modern world.</p>
+        <div class="footer-social">
+          <a href="#">𝕏</a><a href="#">in</a><a href="#">f</a><a href="#">▶</a>
+        </div>
+      </div>
+      <div class="footer-links-group">
+        <div class="footer-col">
+          <h4>Loans</h4>
+          <a href="#">Personal</a><a href="#">Home</a><a href="#">Auto</a><a href="#">Business</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About</a><a href="#">Blog</a><a href="#">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="#">Privacy</a><a href="#">Terms</a><a href="#">Loan Terms</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 NovaPay Inc. All rights reserved.</span>
+      <span>RBI Regulated · Licensed across India</span>
+    </div>
+  </footer>
+</div><!-- /loan -->
+
+<!-- =========================================================
+     FEEDBACK PAGE
+     ========================================================= -->
+<div id="page-feedback" class="page">
+
+  <div class="page-hero">
+    <div class="section-label">We Value Your Opinion</div>
+    <h1>Share your <em>feedback</em> with us</h1>
+    <p>Help us build the best banking experience. Your thoughts shape the future of NovaPay.</p>
+  </div>
+
+  <section class="section" style="max-width:860px;margin:0 auto;padding-bottom:80px;">
+    <div class="auth-form-wrap" style="max-width:100%;">
+
+      <!-- Star Rating -->
+      <div class="form-group" style="text-align:center;margin-bottom:36px;">
+        <label style="display:block;font-size:1rem;margin-bottom:16px;color:var(--muted);">How would you rate your NovaPay experience?</label>
+        <div class="feedback-stars" id="feedbackStars">
+          <span class="fstar" data-val="1" onclick="setRating(1)">★</span>
+          <span class="fstar" data-val="2" onclick="setRating(2)">★</span>
+          <span class="fstar" data-val="3" onclick="setRating(3)">★</span>
+          <span class="fstar" data-val="4" onclick="setRating(4)">★</span>
+          <span class="fstar" data-val="5" onclick="setRating(5)">★</span>
+        </div>
+        <div class="feedback-rating-label" id="feedbackRatingLabel" style="margin-top:10px;color:var(--gold);font-size:0.9rem;min-height:20px;"></div>
+      </div>
+
+      <!-- Category -->
+      <div class="form-group">
+        <label>Feedback Category</label>
+        <select id="fb-category">
+          <option value="">Select a category...</option>
+          <option>General Experience</option>
+          <option>Transfers &amp; Payments</option>
+          <option>Cards &amp; Spending</option>
+          <option>Loans</option>
+          <option>Security &amp; Privacy</option>
+          <option>Mobile App</option>
+          <option>Customer Support</option>
+          <option>Feature Request</option>
+        </select>
+      </div>
+
+      <!-- Name & Email -->
+      <div class="form-row">
+        <div class="form-group">
+          <label>Your Name <span style="color:var(--muted);font-size:0.8rem;">(optional)</span></label>
+          <input type="text" id="fb-name" placeholder="Alex Morgan">
+        </div>
+        <div class="form-group">
+          <label>Email Address <span style="color:var(--muted);font-size:0.8rem;">(optional)</span></label>
+          <input type="email" id="fb-email" placeholder="you@example.com">
+        </div>
+      </div>
+
+      <!-- Subject -->
+      <div class="form-group">
+        <label>Subject</label>
+        <input type="text" id="fb-subject" placeholder="e.g. Love the new analytics dashboard!">
+      </div>
+
+      <!-- Message -->
+      <div class="form-group">
+        <label>Your Message</label>
+        <textarea id="fb-message" rows="5" placeholder="Tell us what's working great, what could be improved, or any ideas you'd like to share..." style="width:100%;background:var(--glass);border:1px solid var(--border);border-radius:12px;padding:14px 16px;color:var(--text);font-family:inherit;font-size:0.95rem;resize:vertical;outline:none;transition:border-color 0.2s;"></textarea>
+      </div>
+
+      <!-- Recommend toggle -->
+      <div class="form-group" style="margin-bottom:32px;">
+        <label style="display:block;margin-bottom:12px;">Would you recommend NovaPay to a friend?</label>
+        <div style="display:flex;gap:12px;">
+          <button class="fb-toggle" id="fb-yes" onclick="setRecommend('yes')" style="flex:1;">👍 Yes, definitely!</button>
+          <button class="fb-toggle" id="fb-maybe" onclick="setRecommend('maybe')" style="flex:1;">🤔 Maybe</button>
+          <button class="fb-toggle" id="fb-no" onclick="setRecommend('no')" style="flex:1;">👎 Not right now</button>
+        </div>
+      </div>
+
+      <button class="form-btn" onclick="submitFeedback()" style="width:100%;">Send Feedback 💬</button>
+
+      <!-- Success state (hidden by default) -->
+      <div id="feedback-success" style="display:none;text-align:center;padding:48px 24px;">
+        <div style="font-size:3rem;margin-bottom:16px;">🎉</div>
+        <h3 style="margin-bottom:12px;">Thank you for your feedback!</h3>
+        <p style="color:var(--muted);max-width:400px;margin:0 auto 28px;">We genuinely appreciate you taking the time. Your input helps us make NovaPay better for everyone.</p>
+        <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+          <button class="btn-primary" onclick="showPage('home')">Back to Home</button>
+          <button class="btn-outline" onclick="resetFeedback()">Submit Another</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo">NovaPay</div>
+        <p>The future of digital banking — fast, secure, and beautifully designed for the modern world.</p>
+        <div class="footer-social">
+          <a href="#">𝕏</a><a href="#">in</a><a href="#">f</a><a href="#">▶</a>
+        </div>
+      </div>
+      <div class="footer-links-group">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#" onclick="showPage('services')">Services</a>
+          <a href="#" onclick="showPage('loan')">Loans</a>
+          <a href="#" onclick="showPage('feedback')">Feedback</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About</a><a href="#">Blog</a><a href="#">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 NovaPay Inc. All rights reserved.</span>
+      <span>RBI Regulated · Licensed across India</span>
+    </div>
+  </footer>
+</div><!-- /feedback -->
+
+
+<script src="script.js"></script>
+</body>
+</html>
